@@ -1,0 +1,46 @@
+{
+  "categories": [
+    {
+      "name": "PIES",
+      "products": [
+        { "name": "BS COMBI PIE (7 inches)", "image": "img/mixpie.jpeg", "wholesale": 113, "retail": 133, "bestSeller": false },
+        { "name": "REGULAR COMBI PIE (8 inches)", "image": "img/B4.jpg", "wholesale": 143, "retail": 158, "bestSeller": true },
+        { "name": "BS BUKO PIE (7 inches)", "image": "img/bukopie.jpeg", "wholesale": 113, "retail": 133, "bestSeller": false },
+        { "name": "REGULAR BUKO PIE (8 inches)", "image": "img/B5.jpg", "wholesale": 143, "retail": 158, "bestSeller": true },
+        { "name": "BS EGG PIE (7 inches)", "image": "img/eggpie.jpeg", "wholesale": 113, "retail": 133, "bestSeller": false },
+        { "name": "REGULAR EGG PIE (8 inches)", "image": "img/B6.jpg", "wholesale": 143, "retail": 158, "bestSeller": true }
+      ]
+    },
+    {
+      "name": "BREADS",
+      "products": [
+        { "name": "CHEESEROLL", "image": "img/B1.jpg", "wholesale": 139, "retail": 149, "bestSeller": true },
+        { "name": "UBE ENSAYMADA", "image": "img/ube ensay.jpg", "wholesale": 139, "retail": 149, "bestSeller": true },
+        { "name": "ENSAYMADA", "image": "img/B3.jpg", "wholesale": 139, "retail": 149, "bestSeller": true },
+        { "name": "SPANISH BREAD", "image": "img/spanish_bread.jpg", "wholesale": 122, "retail": 137, "bestSeller": false },
+        { "name": "CHEESE BREAD", "image": "img/cheese_bread.jpg", "wholesale": 122, "retail": 137, "bestSeller": false }
+      ]
+    },
+    {
+      "name": "CAKES & FLAN",
+      "products": [
+        { "name": "UBE CAKE", "image": "img/B7.jpg", "wholesale": 95, "retail": 110, "bestSeller": true },
+        { "name": "YEMA CAKE", "image": "img/B8.jpg", "wholesale": 95, "retail": 110, "bestSeller": true },
+        { "name": "CHOCOLATE CAKE", "image": "img/choco.jpg", "wholesale": 106, "retail": 123, "bestSeller": false },
+        { "name": "LECHE FLAN", "image": "img/lf.jpg", "wholesale": 95, "retail": 100, "bestSeller": false }
+      ]
+    },
+    {
+      "name": "OTHER PRODUCT",
+      "products": [
+        { "name": "BANANA LOAF", "image": "img/bananaloaf.jpg", "wholesale": null, "retail": 130, "bestSeller": false },
+        { "name": "BANANA MUFFINS", "image": "img/muffins.jpg", "wholesale": null, "retail": 180, "bestSeller": false },
+        { "name": "PIANONO", "image": "img/pianono.jpg", "wholesale": 173, "retail": 188, "bestSeller": false },
+        { "name": "MILKY BREAD", "image": null, "wholesale": null, "retail": 130, "bestSeller": false },
+        { "name": "CASSAVA CAKE", "image": null, "wholesale": null, "retail": 135, "bestSeller": false },
+        { "name": "CRINKLES", "image": null, "wholesale": null, "retail": 104, "bestSeller": false },
+        { "name": "CHEESE BAR", "image": null, "wholesale": null, "retail": 114, "bestSeller": false }
+      ]
+    }
+  ]
+}
